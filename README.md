@@ -1,11 +1,15 @@
 🍽️ Swiggy SQL Analysis
 
 📌 Project Overview
+
 This project analyzes Swiggy restaurant data using MySQL. The dataset contains restaurant details such as city, rating, cost, cuisine, and rating counts.
 
 📊 Dataset Information
+
 Total Records: 148,541
+
 Columns:
+
 id
 name
 city
@@ -19,8 +23,11 @@ address
 menu
 
 🛠️ Tools Used
+
 MySQL Workbench
+
 SQL
+
 GitHub
 
 📈 Analysis Performed
