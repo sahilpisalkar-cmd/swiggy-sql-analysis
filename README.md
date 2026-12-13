@@ -1,9 +1,10 @@
-Swiggy Data Analysis
-Overview
-This project analyzes Swiggy restaurant data using MySQL.
+🍽️ Swiggy SQL Analysis
 
-Dataset
-Rows: 148,541
+📌 Project Overview
+This project analyzes Swiggy restaurant data using MySQL. The dataset contains restaurant details such as city, rating, cost, cuisine, and rating counts.
+
+📊 Dataset Information
+Total Records: 148,541
 Columns:
 id
 name
@@ -16,25 +17,38 @@ lic_no
 link
 address
 menu
-Analysis Performed
-Imported CSV data into MySQL.
-Cleaned rating and cost columns.
-Calculated average restaurant cost by city.
-Identified top-rated restaurants.
-Performed data cleaning for missing values.
-Key Findings
-Large number of restaurants across multiple cities.
-Costs are stored as text and required cleaning.
-Ratings contain non-numeric values such as '--'.
-Data required transformation before analysis.
-SQL Skills Used
-SELECT
-WHERE
-GROUP BY
-ORDER BY
-LIMIT
-AVG
-CAST
-REPLACE
-UPDATE
-ALTER TABLE
+
+🛠️ Tools Used
+MySQL Workbench
+SQL
+GitHub
+
+📈 Analysis Performed
+Data Cleaning
+Handling NULL Values
+Converting Text to Numeric Values
+Average Cost Analysis
+Top Rated Restaurants
+City-wise Restaurant Analysis
+🔍 Sample SQL Query
+SELECT city,
+       ROUND(
+           AVG(
+               CAST(TRIM(REPLACE(cost,'₹','')) AS SIGNED)
+           ),0
+       ) AS avg_cost
+FROM swiggy_restaurants
+GROUP BY city
+ORDER BY avg_cost DESC
+LIMIT 10;
+
+
+📋 Key Findings
+Restaurant costs required cleaning before analysis.
+Ratings contained non-numeric values such as '--'.
+Some cities had significantly higher average restaurant costs.
+Data transformation was required for meaningful insights.
+
+🚀 Author
+Sahil Pisalkar
+
