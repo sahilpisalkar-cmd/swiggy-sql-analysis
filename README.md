@@ -11,15 +11,25 @@ Total Records: 148,541
 Columns:
 
 id
+
 name
+
 city
+
 rating
+
 rating_count
+
 cost
+
 cuisine
+
 lic_no
+
 link
+
 address
+
 menu
 
 🛠️ Tools Used
@@ -31,13 +41,21 @@ SQL
 GitHub
 
 📈 Analysis Performed
+
 Data Cleaning
+
 Handling NULL Values
+
 Converting Text to Numeric Values
+
 Average Cost Analysis
+
 Top Rated Restaurants
+
 City-wise Restaurant Analysis
+
 🔍 Sample SQL Query
+
 SELECT city,
        ROUND(
            AVG(
@@ -51,7 +69,9 @@ LIMIT 10;
 
 
 📋 Key Findings
+
 Restaurant costs required cleaning before analysis.
+
 Ratings contained non-numeric values such as '--'.
 Some cities had significantly higher average restaurant costs.
 Data transformation was required for meaningful insights.
